@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* ================= HEADER ================= */
+
+.headerSection {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    background: linear-gradient(90deg, #000000, #1a1a1a);
+    color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.title {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.center ul {
+    display: flex;
+    gap: 25px;
+}
+
+.center ul li {
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+    transition: 0.3s;
+}
+
+.center ul li:hover {
+    color: #ff9800;
+}
+
+/* Search */
+.search input {
+    padding: 8px 15px;
+    width: 260px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+/* Right */
+.right {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* ================= BANNER ================= */
+
+.bannerBox {
+    margin: 20px auto;
+    max-width: 1400px;
+}
+
+.bannerBox img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ================= COLLECTION ================= */
+
+.collectionSection {
+    max-width: 1300px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.collectionSection h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    font-weight: 600;
+    border-left: 5px solid #ff9800;
+    padding-left: 10px;
+}
+
+/* ================= PRODUCT GRID ================= */
+
+.menImages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+/* Product Card */
+.menImages img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.menImages img:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .headerSection {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .search input {
+        width: 100%;
+    }
+
+    .collectionSection {
+        margin: 20px auto;
+    }
+}
